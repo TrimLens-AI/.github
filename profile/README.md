@@ -2,7 +2,7 @@
   <a href="https://trimlens.ai"><img src="https://raw.githubusercontent.com/TrimLens-AI/.github/main/profile/trimlens-banner.png" alt="TrimLens AI: Stop AI overspend. Discover savings, generate fixes, verify quality, prove ROI." width="100%"></a>
 </p>
 
-**TrimLens AI** finds where your company's AI spend is wasted across **Azure, AWS and Google Cloud**, writes the fix as a pull request, verifies quality on your real requests, and proves the saving in your cloud bill.
+**TrimLens AI** finds AI overspend across **Azure, AWS and Google Cloud**, writes the fix as a pull request, verifies quality on your real requests, and proves the saving in your cloud bill.
 
 | | |
 |---|---|
